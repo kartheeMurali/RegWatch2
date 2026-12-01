@@ -1,0 +1,41 @@
+control_code,description,owner,system,frequency
+CTL-SOC-01,"24x7 SIEM correlation rules ingesting firewall, EDR, IAM, and core banking logs with automated P1 pager alerting.",Meera Nair,Splunk Enterprise SIEM,Continuous
+CTL-SOC-02,"Incident war-room runbook and automated ticketing workflow tracking detection-to-containment timestamps.",Meera Nair,ServiceNow SecOps,Per Incident
+CTL-SOC-03,"Regulatory incident reporting checklist and template repository for CERT-In and sector regulator submissions within 24 hours.",Meera Nair,Archer GRC,Per Incident
+CTL-SOC-04,"Automated forensic snapshot capture of EC2/VM memory and disk volumes on high-severity EDR alerts.",Arjun Rao,CrowdStrike Falcon + AWS Snapshots,Per Incident
+CTL-SOC-05,"Immutable WORM S3 bucket retaining firewall, proxy, and authentication logs for 180 days with SHA-256 hash chaining.",Arjun Rao,AWS S3 Object Lock,Continuous
+CTL-SOC-06,"Post-incident RCA review gate in Risk Committee requiring closure sign-off within 15 working days.",Meera Nair,Jira + Confluence,Per Incident
+CTL-VUL-01,"Authenticated vulnerability scanning across all production servers, containers, and network appliances.",Vikram Patel,Qualys VMDR,Weekly
+CTL-VUL-02,"Automated SLA tracking for critical CVSS >= 9.0 patches within 7 days and high patches within 30 days.",Vikram Patel,ManageEngine Patch Manager,Weekly
+CTL-VUL-03,"Independent CREST/CERT-In empaneled penetration test of external web apps and trading APIs.",Vikram Patel,External VAPT Portal,Semi-Annual
+CTL-VUL-04,"Web Application Firewall (WAF) blocking OWASP Top 10 exploits and anomalous API rate spikes.",Vikram Patel,Cloudflare Enterprise WAF,Continuous
+CTL-VUL-05,"DDoS volumetric and application-layer mitigation scrubbing active on public ingress endpoints.",Arjun Rao,Cloudflare Magic Transit,Continuous
+CTL-IAM-01,"Hardware token / FIDO2 or TOTP MFA enforced across SSO, VPN, and cloud management consoles.",Rohan Verma,Okta Workforce Identity,Continuous
+CTL-IAM-02,"Privileged Access Management (PAM) vault with just-in-time session recording for root and DBA access.",Rohan Verma,CyberArk PAM,Continuous
+CTL-IAM-03,"Quarterly user access recertification campaign with automated revocation of unapproved entitlements.",Rohan Verma,SailPoint IdentityNow,Quarterly
+CTL-IAM-04,"Endpoint Detection and Response (EDR) agent enforcement and USB mass storage block via MDM policy.",Vikram Patel,CrowdStrike Falcon + Intune,Continuous
+CTL-IAM-05,"Automated dormant account suspension after 45 days of inactivity in Active Directory and core apps.",Rohan Verma,Okta + Active Directory,Daily
+CTL-DAT-01,"AES-256 KMS envelope encryption enforced on RDS databases, S3 buckets, and Kafka volumes.",Ananya Iyer,AWS KMS + PostgreSQL,Continuous
+CTL-DAT-02,"TLS 1.2/1.3 enforcement with HSTS and automated certificate expiry alerts 30 days prior.",Ananya Iyer,NGINX + CertManager,Continuous
+CTL-DAT-03,"Automated data lifecycle purge jobs deleting expired customer PII records per retention schedule.",Ananya Iyer,Snowflake + Airflow,Monthly
+CTL-DAT-04,"Data residency guardrails via AWS SCP restricting payment workloads to ap-south-1 (Mumbai) and ap-south-2 (Hyderabad).",Arjun Rao,AWS Organizations SCP,Continuous
+CTL-DAT-05,"Data Loss Prevention (DLP) policies blocking unencrypted PII exfiltration over email and web uploads.",Ananya Iyer,Microsoft Purview DLP,Continuous
+CTL-PRI-01,"Modular consent banner and preference center capturing granular purpose-wise opt-in consent timestamps.",Kavita Sharma,OneTrust Consent Management,Continuous
+CTL-PRI-02,"Self-service consent withdrawal API propagating revocation events to downstream CRM and analytics pipelines within 24 hours.",Kavita Sharma,OneTrust + Kafka Consent Bus,Continuous
+CTL-PRI-03,"Data Principal Request (DSAR) portal tracking acknowledgement within 48h and fulfillment within 30 days.",Kavita Sharma,OneTrust Privacy Rights,Per Request
+CTL-PRI-04,"Data breach triage workflow alerting DPO and generating Data Protection Board draft notifications.",Kavita Sharma,ServiceNow Privacy + OneTrust,Per Incident
+CTL-PRI-05,"Age-gating check at account signup flagging minors; manual review queue for guardian verification.",Kavita Sharma,Identity Verification Service,Continuous
+CTL-VND-01,"Pre-contract vendor risk questionnaire covering ISO 27001, financial stability, and data residency.",Suresh Menon,OneTrust Third-Party Risk,Per Onboarding
+CTL-VND-02,"Standard legal addendum enforcing right-to-audit, 24h breach notice, and sub-processor approval.",Suresh Menon,Ironclad CLM,Per Contract
+CTL-VND-03,"Annual SOC 2 Type II and ISO 27001 certificate verification for Tier-1 outsourcing vendors.",Suresh Menon,OneTrust Third-Party Risk,Annual
+CTL-VND-04,"Documented vendor exit playbook and escrow verification for critical payment and cloud providers.",Suresh Menon,Archer GRC,Annual
+CTL-VND-05,"Continuous external attack surface monitoring of Tier-1 vendor domains and SSL posture.",Vikram Patel,BitSight Security Ratings,Continuous
+CTL-BCP-01,"Semi-annual DR failover exercise switching live traffic between Mumbai and Hyderabad regions.",Arjun Rao,AWS Route53 + DR Runbook,Semi-Annual
+CTL-BCP-02,"Automated daily database backups replicated to air-gapped immutable vault with weekly restore verification.",Arjun Rao,Rubrik Zero Trust Backup,Daily
+CTL-BCP-03,"Business Impact Analysis (BIA) and RTO/RPO register updated annually across critical business services.",Arjun Rao,Archer GRC,Annual
+CTL-GOV-01,"Quarterly Board Risk Committee security posture pack covering KRIs, open regulatory findings, and SLA aging.",Meera Nair,Archer GRC + PowerBI,Quarterly
+CTL-GOV-02,"Mandatory annual cybersecurity and privacy awareness training with simulated phishing campaigns.",Meera Nair,KnowBe4,Annual
+CTL-SEC-01,"API gateway schema validation, OAuth2 mTLS token binding, and per-client rate limiting.",Vikram Patel,Kong API Gateway,Continuous
+CTL-SEC-02,"SAST/DAST and dependency SCA gates in CI/CD blocking builds with critical CVEs.",Vikram Patel,GitHub Advanced Security,Per Commit
+CTL-SEC-03,"Dark-web credential leak monitoring for corporate domains and executive accounts.",Meera Nair,Recorded Future,Continuous
+CTL-SEC-04,"Database Activity Monitoring (DAM) alerting on bulk PII exports exceeding 10,000 rows.",Ananya Iyer,Imperva DAM,Continuous

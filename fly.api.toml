@@ -1,0 +1,37 @@
+app = "regwatch-api"
+primary_region = "sin"
+
+[build]
+  dockerfile = "Dockerfile.api"
+
+[env]
+  APP_ENV = "prod"
+  AUTO_SEED = "true"
+  DATABASE_URL = "sqlite:////data/regwatch.db"
+  FAISS_INDEX_PATH = "/data/faiss.index"
+  EMBEDDINGS = "local"
+  LOCAL_EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
+
+[mounts]
+  source = "regwatch_data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+  [[http_service.checks]]
+    interval = "30s"
+    timeout = "10s"
+    grace_period = "30s"
+    method = "GET"
+    path = "/health"
+
+[[vm]]
+  memory = "2gb"
+  cpu_kind = "shared"
+  cpus = 1

@@ -1,0 +1,26 @@
+policy_code,section,title,text,owner,version
+POL-CYB-01,1.1,Cyber Incident Detection and Escalation,"The Security Operations Center (SOC) shall monitor SIEM alerts 24x7 and escalate confirmed security incidents to the CISO within 2 hours of detection.",Meera Nair,v2.4
+POL-CYB-01,1.2,Regulatory Incident Notification,"For major cyber incidents impacting customer data or core payment rails, the CISO shall notify CERT-In and the sector regulator within 24 hours of preliminary assessment.",Meera Nair,v2.4
+POL-CYB-01,1.3,Forensic Evidence Preservation,"IT Infrastructure and SOC teams shall preserve volatile memory images, firewall logs, and endpoint telemetry for at least 90 days following any security incident.",Arjun Rao,v2.4
+POL-CYB-01,1.4,Root Cause Analysis and Closure,"A formal post-incident root cause analysis (RCA) report must be submitted to the Risk Committee within 15 working days of incident containment.",Meera Nair,v2.4
+POL-CYB-02,2.1,Vulnerability Assessment and Patching,"Critical vulnerabilities rated CVSS 9.0 or above shall be remediated within 7 days of vendor patch release; high-severity patches within 30 days.",Vikram Patel,v3.1
+POL-CYB-02,2.2,Penetration Testing Cadence,"External-facing web applications, APIs, and trading systems shall undergo independent penetration testing semi-annually.",Vikram Patel,v3.1
+POL-CYB-02,2.3,Log Retention and Integrity,"Authentication, authorization, and privileged access logs across core systems must be retained in immutable append-only storage for a minimum of 180 days.",Arjun Rao,v3.1
+POL-ACC-01,3.1,Multi-Factor Authentication,"Multi-factor authentication (MFA) is mandatory for all remote access, VPN connections, cloud consoles, and privileged administrative accounts.",Rohan Verma,v2.0
+POL-ACC-01,3.2,Privileged Access Reviews,"User access entitlements for production databases and privileged roles shall be reviewed quarterly by system owners and IAM governance.",Rohan Verma,v2.0
+POL-ACC-01,3.3,Endpoint Hardening and EDR,"All corporate laptops and production servers shall run approved Endpoint Detection and Response (EDR) agents with USB mass storage disabled by default.",Vikram Patel,v2.0
+POL-DAT-01,4.1,Encryption at Rest and in Transit,"Sensitive personal data and financial records shall be encrypted at rest using AES-256 and in transit using TLS 1.2 or higher.",Ananya Iyer,v1.8
+POL-DAT-01,4.2,Data Retention and Purging,"Customer personal data shall not be retained beyond the statutory retention period or once the specified purpose is fulfilled, unless legally mandated.",Ananya Iyer,v1.8
+POL-DAT-01,4.3,Data Localization for Payment Data,"All payment system transaction data shall be stored exclusively on servers physically located within India.",Arjun Rao,v1.8
+POL-PRI-01,5.1,Notice and Consent Collection,"Before collecting personal data, digital platforms shall present an itemized privacy notice in plain language and obtain explicit, affirmative opt-in consent.",Kavita Sharma,v1.5
+POL-PRI-01,5.2,Consent Withdrawal Mechanism,"Data principals shall be provided an accessible self-service mechanism to withdraw consent with ease comparable to giving consent.",Kavita Sharma,v1.5
+POL-PRI-01,5.3,Data Principal Rights Fulfillment,"Requests for access, correction, or erasure of personal data shall be acknowledged within 48 hours and fulfilled within 30 days.",Kavita Sharma,v1.5
+POL-PRI-01,5.4,Personal Data Breach Notification,"In the event of a personal data breach, the Data Protection Officer shall notify the Data Protection Board without undue delay, targeting within 72 hours.",Kavita Sharma,v1.5
+POL-PRI-01,5.5,Children and Guardian Consent,"Processing personal data of individuals under 18 years requires verifiable parental consent and prohibits behavioral tracking or targeted advertising.",Kavita Sharma,v1.5
+POL-VND-01,6.1,Third-Party Risk Due Diligence,"Prior to onboarding any critical IT or business process vendor, Procurement and InfoSec shall conduct security, financial, and operational due diligence.",Suresh Menon,v2.2
+POL-VND-01,6.2,Outsourcing Contractual Clauses,"All material outsourcing agreements shall include right-to-audit clauses, data confidentiality covenants, and sub-contracting approval requirements.",Suresh Menon,v2.2
+POL-VND-01,6.3,Vendor Concentration and Exit Plans,"Critical outsourced functions must maintain documented exit strategies and annual business continuity testing to prevent single-vendor lock-in.",Suresh Menon,v2.2
+POL-VND-01,6.4,Annual Vendor Security Review,"Material outsourcing service providers shall undergo an annual compliance and SOC 2 Type II or ISO 27001 review.",Suresh Menon,v2.2
+POL-BCP-01,7.1,Disaster Recovery and Failover Drills,"Core clearing, settlement, and customer-facing systems shall conduct disaster recovery (DR) failover drills semi-annually with RTO under 4 hours.",Arjun Rao,v2.1
+POL-BCP-01,7.2,Offline Immutable Backups,"Critical databases and configuration stores shall be backed up daily to air-gapped or immutable WORM object storage.",Arjun Rao,v2.1
+POL-GOV-01,8.1,Board Cyber Risk Reporting,"The CISO shall present a quarterly cybersecurity posture, open regulatory gap, and incident metrics dashboard to the Board Risk Committee.",Meera Nair,v1.9
